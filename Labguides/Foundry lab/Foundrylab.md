@@ -177,7 +177,7 @@ structured datasets required for operational insights.
 
 2.  Select **+ New workspace**.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image52.png)
+    ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image94.png)
 
 3.  Enter the name of the workspace as +++fabws@lab.LabInstance.Id+++
     and select **Apply**.
