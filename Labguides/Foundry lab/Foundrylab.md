@@ -41,19 +41,21 @@ shipping, returns, and customer support policies.
 
     - TAP - +++@lab.CloudPortalCredential(User1).AccessToken+++
 
-2.  Select **Get Started** to activate the Copilot Studio trial.
+2.  Select the **3 dots** in the left pane and select **Open classic experience** -> **Skip feedback**.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image91.png)
+     ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image91.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image92.png)
+    
+3.  Select **Get Started** to activate the Copilot Studio trial.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image93.png)
 
-4.  Select **Agents** -\> **+ Create blank agent**. Enter the name +++TrailAssist Concierge+++
+5.  Select **Agents** -\> **+ Create blank agent**. Enter the name +++TrailAssist Concierge+++
 
     ![](https://raw.githubusercontent.com/technofocus-pte/entrprsagntscpltstdfrntr/refs/heads/main/Labguides/Foundry%20lab/media/image2.png)
 
-5.  Select **Edit** to edit the details of the agent and enter the below description and select **Save**.
+6.  Select **Edit** to edit the details of the agent and enter the below description and select **Save**.
 
     ```
     A customer-facing AI assistant that helps users with
